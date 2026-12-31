@@ -1,2 +1,3 @@
 # mio-cloud
-MIO的云 Windows 桌面状态栏发布与更新
+mio的岛正式更名为miocloud
+IO的云 Windows 桌面状态栏发布与更新
